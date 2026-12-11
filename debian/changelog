@@ -1,3 +1,9 @@
+waagent (2.12.0.2-3+pexip25u7) pexip-trixie; urgency=medium
+
+  * Fix timestamp in debian/changelog to stop debhelper 14 complaining.
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Fri, 11 Dec 2026 15:26:04 +0000
+
 waagent (2.12.0.2-3+pexip25u6) pexip-trixie; urgency=medium
 
   * d/p/pexos: add missing uuid import + fix `get_nic_state`
@@ -35,7 +41,7 @@ waagent (2.12.0.2-3+pexip25u1) pexip-trixie; urgency=medium
   * d/p: drop superseded patches
   * d/p/pexos: refresh patch
 
- -- Huw Jones <huw@pexip.com>  Thu, 06 Nov 2025 16:27:04 0000
+ -- Huw Jones <huw@pexip.com>  Thu, 06 Nov 2025 16:27:04 +0000
 
 waagent (2.12.0.2-3) unstable; urgency=medium
 
